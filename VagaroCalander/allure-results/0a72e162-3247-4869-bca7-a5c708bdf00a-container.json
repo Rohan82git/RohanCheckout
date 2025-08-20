@@ -1,0 +1,1 @@
+{"uuid":"0a72e162-3247-4869-bca7-a5c708bdf00a","name":"testScipt.VLoginTest","children":["4606ef7e-0195-4b52-9fa9-c68e679e6850"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1750660089774,"stop":1750660101094}],"afters":[],"start":1750660089732,"stop":1750660130114}

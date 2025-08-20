@@ -1,0 +1,1 @@
+{"uuid":"397f9e6c-b370-484b-b55f-a0cb0ed449b5","name":"testScipt.ClearCalander","children":["7124f437-7eeb-4a7a-af08-d3b10ac2f586"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1751136985176,"stop":1751137067922}],"afters":[],"start":1751136985016,"stop":1751137278551}
